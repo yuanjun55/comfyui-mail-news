@@ -1,26 +1,26 @@
 # 📰 ComfyUI 每日热门插件排行榜
-**自动更新时间：2026-11-28 01:47:23（北京时间）**
+**自动更新时间：2026-11-29 00:34:27（北京时间）**
 ---
 
-## 【第1名】⭐ 148891 收藏
+## 【第1名】⭐ 149017 收藏
 - **项目**：[Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI)
 - **描述**：The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.
-- **更新时间**：2026-11-27
+- **更新时间**：2026-11-28
 ---
 
-## 【第2名】⭐ 30568 收藏
+## 【第2名】⭐ 30581 收藏
 - **项目**：[ATH-MaaS/Pixelle-Video](https://github.com/ATH-MaaS/Pixelle-Video)
 - **描述**：🚀 AI 全自动短视频引擎 | AI Fully Automated Short Video Engine
 - **更新时间**：2026-06-14
 ---
 
-## 【第3名】⭐ 16957 收藏
+## 【第3名】⭐ 16965 收藏
 - **项目**：[Comfy-Org/ComfyUI-Manager](https://github.com/Comfy-Org/ComfyUI-Manager)
 - **描述**：ComfyUI-Manager is an extension designed to enhance the usability of ComfyUI. It offers management functions to install, remove, disable, and enable various custom nodes of ComfyUI. Furthermore, this extension provides a hub feature and convenience functions to access a wide range of information within ComfyUI.
-- **更新时间**：2026-11-27
+- **更新时间**：2026-11-28
 ---
 
-## 【第4名】⭐ 9088 收藏
+## 【第4名】⭐ 9092 收藏
 - **项目**：[LykosAI/StabilityMatrix](https://github.com/LykosAI/StabilityMatrix)
 - **描述**：Multi-Platform Package Manager for Stable Diffusion
 - **更新时间**：2026-11-24
@@ -32,13 +32,13 @@
 - **更新时间**：2024-12-20
 ---
 
-## 【第6名】⭐ 7919 收藏
+## 【第6名】⭐ 7928 收藏
 - **项目**：[Osmantic/ODS](https://github.com/Osmantic/ODS)
 - **描述**：ODS V3 Pre-Release: Public testing and refinement ahead of the official V3 launch. Turn your PC, Mac, or Linux box into a private AI server.
 - **更新时间**：2026-11-25
 ---
 
-## 【第7名】⭐ 7912 收藏
+## 【第7名】⭐ 7910 收藏
 - **项目**：[TheLastBen/fast-stable-diffusion](https://github.com/TheLastBen/fast-stable-diffusion)
 - **描述**：fast-stable-diffusion + DreamBooth
 - **更新时间**：2025-11-29
@@ -50,13 +50,13 @@
 - **更新时间**：2025-03-07
 ---
 
-## 【第9名】⭐ 7312 收藏
+## 【第9名】⭐ 7311 收藏
 - **项目**：[AbdullahAlfaraj/Auto-Photoshop-StableDiffusion-Plugin](https://github.com/AbdullahAlfaraj/Auto-Photoshop-StableDiffusion-Plugin)
 - **描述**：A user-friendly plug-in that makes it easy to generate stable diffusion images inside Photoshop using either Automatic or ComfyUI as a backend.
 - **更新时间**：2024-04-22
 ---
 
-## 【第10名】⭐ 6839 收藏
+## 【第10名】⭐ 6840 收藏
 - **项目**：[kijai/ComfyUI-WanVideoWrapper](https://github.com/kijai/ComfyUI-WanVideoWrapper)
 - **描述**：无描述
 - **更新时间**：2026-11-13
@@ -68,13 +68,13 @@
 - **更新时间**：2026-03-02
 ---
 
-## 【第12名】⭐ 6557 收藏
+## 【第12名】⭐ 6571 收藏
 - **项目**：[wiltodelta/remove-ai-watermarks](https://github.com/wiltodelta/remove-ai-watermarks)
 - **描述**：Remove visible and invisible AI watermarks from images and video, clean supported audio watermarks, and strip AI provenance metadata. Python library, CLI, and agent skill for SynthID, C2PA, and other AI marks. By Victor Kuznetsov.
 - **更新时间**：2026-11-27
 ---
 
-## 【第13名】⭐ 6191 收藏
+## 【第13名】⭐ 6194 收藏
 - **项目**：[cubiq/ComfyUI_IPAdapter_plus](https://github.com/cubiq/ComfyUI_IPAdapter_plus)
 - **描述**：无描述
 - **更新时间**：2025-04-14
@@ -86,25 +86,25 @@
 - **更新时间**：2026-09-11
 ---
 
-## 【第15名】⭐ 4819 收藏
+## 【第15名】⭐ 4823 收藏
 - **项目**：[mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI)
 - **描述**：SwarmUI (formerly StableSwarmUI), A Modular Stable Diffusion Web-User-Interface, with an emphasis on making powertools easily accessible, high performance, and extensibility.
 - **更新时间**：2026-11-22
 ---
 
-## 【第16名】⭐ 4716 收藏
+## 【第16名】⭐ 4720 收藏
 - **项目**：[comfyanonymous/ComfyUI_examples](https://github.com/comfyanonymous/ComfyUI_examples)
 - **描述**：Examples of ComfyUI workflows
 - **更新时间**：2025-11-26
 ---
 
-## 【第17名】⭐ 4640 收藏
+## 【第17名】⭐ 4684 收藏
 - **项目**：[Arekejoker/qwen21-nsfw-pose-skill](https://github.com/Arekejoker/qwen21-nsfw-pose-skill)
 - **描述**：Qwen-Image 2.1 NSFW/姿势出图 skill：作者级提示词配方 + NSFW LoRA + 136 姿势 VNCCS 人偶控制；适用 Claude Code / Codex / Cursor / OpenClaw
 - **更新时间**：2026-10-26
 ---
 
-## 【第18名】⭐ 4302 收藏
+## 【第18名】⭐ 4304 收藏
 - **项目**：[Fannovel16/comfyui_controlnet_aux](https://github.com/Fannovel16/comfyui_controlnet_aux)
 - **描述**：ComfyUI's ControlNet Auxiliary Preprocessors
 - **更新时间**：2026-11-17
@@ -116,7 +116,7 @@
 - **更新时间**：2026-01-12
 ---
 
-## 【第20名】⭐ 4291 收藏
+## 【第20名】⭐ 4292 收藏
 - **项目**：[Lightricks/ComfyUI-LTXVideo](https://github.com/Lightricks/ComfyUI-LTXVideo)
 - **描述**：LTX-Video Support for ComfyUI
 - **更新时间**：2026-11-12
